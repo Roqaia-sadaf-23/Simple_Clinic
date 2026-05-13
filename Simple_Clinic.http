@@ -1,0 +1,6 @@
+@Simple_Clinic_HostAddress = http://localhost:5042
+
+GET {{Simple_Clinic_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
